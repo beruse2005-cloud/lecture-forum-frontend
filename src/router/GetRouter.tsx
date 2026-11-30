@@ -22,8 +22,8 @@ const router = createBrowserRouter([
     },
     {
         path: "/admin",
-        element: <AdminLayout />
-    }
+        element: <AdminLayout />,
+    },
 ]);
 
 export default router;
