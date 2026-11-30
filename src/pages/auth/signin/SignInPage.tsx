@@ -74,11 +74,7 @@ function SignInPage() {
                     placeholder={"비밀번호를 입력해주세요"}
                 />
                 {errors.root && <AuthRootErrorMessage>{errors.root.message}</AuthRootErrorMessage>}
-                <Button
-                    color={"primary"}
-                    variant={"contained"}
-                    type={"submit"}
-                    disabled={isSubmitting}>
+                <Button color={"primary"} variant={"contained"} type={"submit"} disabled={isSubmitting}>
                     로그인
                 </Button>
                 <Button color={"secondary"} variant={"contained"} as={Link} to={"/auth/signup"}>
