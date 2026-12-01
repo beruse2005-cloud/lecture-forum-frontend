@@ -49,12 +49,12 @@ const guestLoader = () => {
 const router = createBrowserRouter([
     {
         path: "/",
-        loader: guestLoader,
         element: <MainLayout />,
         children: [
             { index: true, element: <HomePage /> },
             {
                 path: "auth",
+                loader: guestLoader,
                 children: [
                     { path: "signin", element: <SignInPage /> },
                     { path: "signup", element: <SignUpPage /> },
