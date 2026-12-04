@@ -18,7 +18,7 @@ import {
 import axiosInstance from "../../../../api/axiosInstance.ts";
 import { useAuthStore } from "../../../../stores/authStore.ts";
 import SelectGroup, { type OptionType } from "../../../../components/common/select/SelectGroup.tsx";
-import { CategoryState } from "../../../../types/categoryType.ts";
+import { CategoryState } from "../../../../types/category.type.ts";
 import * as axios from "axios";
 
 function AdminCategoryCreatePage() {
