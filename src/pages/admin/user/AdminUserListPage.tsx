@@ -61,8 +61,8 @@ function AdminUserListPage() {
 
     // 페이지 번호(매개변수)를 통해 page 라는 쿼리스트링 값을 변화시키는 핸들러
     const handlePageChange = (page: number) => {
-        searchParams.set("page", page.toString());  // React가 관리 중인 searchParams라는 state의 값을 업데이트
-        setSearchParams(searchParams);  // 실제 주소를 그 state의 값으로 업데이트;
+        searchParams.set("page", page.toString()); // React가 관리 중인 searchParams라는 state의 값을 업데이트
+        setSearchParams(searchParams); // 실제 주소를 그 state의 값으로 업데이트;
     };
 
     return (
@@ -114,7 +114,7 @@ function AdminUserListPage() {
                                             {item.deletedAt ? "탈퇴" : "정상"}
                                         </Badge>
                                     </AdminTd>
-                                    <AdminTd>{new Date(item.createdAt).toLocaleString()}</AdminTd>
+                                    <AdminTd>{new Date(item.createdAt).toLocaleDateString()}</AdminTd>
                                     <AdminTd>기능</AdminTd>
                                 </tr>
                             ))}
