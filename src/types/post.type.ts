@@ -9,5 +9,13 @@ export type Post = {
     option1Text: string | null;
     option2Text: string | null;
     userId: number;
-    categoryId: number | null;
+    categoryId: number;
+    user?: {
+        id: number;
+        nickname: string;
+    }
+    category?: {
+        id: number;
+        name: string;
+    }
 }
