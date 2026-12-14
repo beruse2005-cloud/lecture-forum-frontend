@@ -14,9 +14,9 @@ const fetchPostList = async (
     page: number,
     size: number,
 ): Promise<PaginationResponseType<Post>> => {
-    const response = await axiosInstance.get("/post", { params: { categoryId, page, size } })
+    const response = await axiosInstance.get("/post", { params: { categoryId, page, size } });
     return response.data.data;
-}
+};
 
 const fetchPostById = async (id: number): Promise<Post> => {
     const response = await axiosInstance.get(`/post/${id}`);
@@ -26,7 +26,7 @@ const fetchPostById = async (id: number): Promise<Post> => {
 const updatePost = async (id: number, input: UpdatePostInputType): Promise<Post> => {
     const response = await axiosInstance.patch(`/post/${id}`, input);
     return response.data.data;
-}
+};
 
 export default {
     createPost,

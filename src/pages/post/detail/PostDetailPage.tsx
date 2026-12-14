@@ -76,7 +76,7 @@ function PostDetailPage() {
                             <Button
                                 color={"warning"}
                                 variant={"contained"}
-                                onClick={() => navigate(`post/update/${post.id}`)}>
+                                onClick={() => navigate(`/post/update/${post.id}`)}>
                                 수정
                             </Button>
                             <Button color={"error"} variant={"contained"}>
