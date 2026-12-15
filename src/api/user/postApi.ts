@@ -46,6 +46,7 @@ const votePost = async (id: number, option: 1 | 2) => {
 const  cancelVote = async (id: number) => {
     await axiosInstance.delete(`post/${id}/vode`);
 }
+
 export default {
     createPost,
     fetchPostList,
