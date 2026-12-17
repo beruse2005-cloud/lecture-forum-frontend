@@ -1,9 +1,9 @@
 import styled from "styled-components";
 
 export const ReplyContainer = styled.div`
-  margin-top: 40px;
-  padding-top: 30px;
-  border-top: 2px solid ${(props) => props.theme.color.divider};
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid ${props => props.theme.color.divider};
 `;
 
 export const ReplyTitle = styled.h3`
@@ -23,4 +23,10 @@ export const ReplyTitle = styled.h3`
         font-size: 18px;
         margin-left: 4px;
     }
+`;
+
+export const StyledReplyForm = styled.form`
+    display: flex;
+    gap: 12px;
+    margin-bottom: 40px;
 `;
